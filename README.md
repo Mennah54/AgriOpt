@@ -64,7 +64,7 @@ Vary water budget, season-to-season variability, and number of observed seasons.
 
 ### Application screenshots
 The following screenshot shows the running Streamlit application overview. Additional page screenshots can be added to `assets/` as they are uploaded:
-![AgriOpt application overview](assets/app-overview.webp)
+![AgriOpt application overview](https://raw.githubusercontent.com/Mennah54/AgriOpt/main/assets/app-overview.webp)
 
 See [`assets/README.md`](assets/README.md). Use authentic app screenshots, not mockups or stock images.
 
