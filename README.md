@@ -63,11 +63,8 @@ Explore water allocation across wheat, fava beans, winter tomato, and sugar beet
 Vary water budget, season-to-season variability, and number of observed seasons. The planner learns from noisy simulated seasons and is evaluated on a newly simulated season. Results are simulation outputs, not field-trial findings.
 
 ### Application screenshots
-The repository includes the research performance figure, but not verified screenshots of the running Streamlit interface. Add real screenshots captured from the app to `assets/`:
-- `assets/app-overview.png`
-- `assets/cotton-dashboard.png`
-- `assets/multi-crop-farm.png`
-- `assets/trust-lab.png`
+The following screenshot shows the running Streamlit application overview. Additional page screenshots can be added to `assets/` as they are uploaded:
+![AgriOpt application overview](assets/app-overview.webp)
 
 See [`assets/README.md`](assets/README.md). Use authentic app screenshots, not mockups or stock images.
 
